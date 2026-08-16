@@ -1,0 +1,158 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #1f1f1f;
+}
+
+.app {
+  width: 614px;
+  min-height: 100vh;
+  margin: 0 auto;
+  background-color: white;
+}
+
+.header {
+  padding: 20px;
+  text-align: center;
+  border-bottom: 1px solid #222;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+main {
+  padding: 30px;
+}
+
+/* Add Project */
+.project-section {
+  border: 1px solid #222;
+  border-radius: 6px;
+  padding: 20px;
+  margin-bottom: 26px;
+}
+
+.project-section h2 {
+  margin-top: 0;
+}
+
+.project-section form {
+  display: flex;
+  flex-direction: column;
+}
+
+.project-section label {
+  margin-bottom: 8px;
+}
+
+.project-section input,
+.project-section textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  border: 1px solid #222;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.project-section textarea {
+  height: 80px;
+}
+
+.project-section button {
+  width: 120px;
+  padding: 8px 16px;
+  background-color: #222;
+  color: white;
+  border: 1px solid #222;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* Search and Projects */
+.projects-container {
+  border: 1px solid #222;
+  border-radius: 6px;
+  padding: 12px;
+  margin-bottom: 26px;
+}
+
+/* Search */
+.search {
+  margin-bottom: 20px;
+}
+
+.search input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #222;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+/* Project List */
+.project-list {
+  padding: 0 8px;
+}
+
+/* Project Card */
+.project-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+/* Project Image Placeholder */
+.project-image {
+  width: 70px;
+  height: 70px;
+  border: 1px solid #222;
+  border-radius: 5px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.project-image::before,
+.project-image::after {
+  content: "";
+  position: absolute;
+  width: 42px;
+  height: 1px;
+  background: #222;
+  top: 50%;
+  left: 50%;
+}
+
+.project-image::before {
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+
+.project-image::after {
+  transform: translate(-50%, -50%) rotate(-45deg);
+}
+
+/* Project Text */
+.project-card h3 {
+  margin: 0 0 6px;
+}
+
+.project-card p {
+  margin: 0;
+}
+@media (max-width: 650px) {
+  .app {
+    width: 100%;
+  }
+
+  main {
+    padding: 20px;
+  }
+}
